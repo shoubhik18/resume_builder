@@ -1,0 +1,83 @@
+{
+  "job": {
+    "title": "Financial Accountant",
+    "summary": "Google accountants are a savvy bunch who handle the core accounting responsibilities at Google. You know your accounting principles and the full accounting process end to end. You'll advise on financial reports required by governmental regulations, and review, analyze, and interpret financial and budgetary reports. Every day is a new challenge, and you're continually looking for ways to help our team become more efficient and effective. A team player at heart, you collaborate with our global...",
+    "description": "Google accountants are a savvy bunch who handle the core accounting responsibilities at Google. You know your accounting principles and the full accounting process end to end. You'll advise on financial reports required by governmental regulations, and review, analyze, and interpret financial and budgetary reports. Every day is a new challenge, and you're continually looking for ways to help our team become more efficient and effective. A team player at heart, you collaborate with our global team, advocate best practices and pitch in where needed. You move fast while keeping your attention to detail, and you tap into your problem-solving skills to support business objectives.\n\nIn Finance, we strive to build the appropriate infrastructure and financial controls to mitigate risk well ahead of time.\n\nAs a Financial Accountant, you will play a vital role in supporting and delivering these objectives. You will be responsible for ensuring the integrity and accuracy of financial reporting for activities in Korea in accordance with US GAAP, K-IFRS and various other statutory requirements, as well as contributing to build up AI driven working environments.\n\nThe name Google came from \"googol,\" a mathematical term for the number 1 followed by 100 zeros. And nobody at Google loves big numbers like the Finance team when providing in depth analysis on all manner of strategic decisions across Google products. From developing forward-thinking analysis to generating management reports to scaling our automated financial processes, the Finance organization is an important partner and advisor to the business.",
+    "employmentType": "Other",
+    "workMode": "Unknown",
+    "jobLevel": "Mid"
+  },
+  "company": {
+    "name": "Google",
+    "description": "",
+    "website": "https://about.google"
+  },
+  "location": {
+    "relocation": false,
+    "visaSponsorship": false,
+    "additional": [],
+    "city": "Seoul",
+    "country": "South Korea"
+  },
+  "requirements": {
+    "requiredExperience": [
+      "Bachelor's degree in Finance or Accounting or equivalent practical experience.",
+      "Certified Public Accountant (CPA) or Chartered Accountant (CA).",
+      "4 years of experience in accounting and taxes, compliance, or finance operations."
+    ],
+    "preferredExperience": [
+      "Experience managing project planning, status reporting, timeline estimation, issue tracking, meeting facilitation, and project documentation.",
+      "Experience with handling regulatory and compliance requirements for legal entities in Korea.",
+      "Understanding of accounting principles, both K-IFRS and USGAAP, and related accounting standards.",
+      "Ability to have strong attention to detail, organizational skills and focus on continuous improvement.",
+      "Ability to have a collaborative style and work with cross-functional and international teams.",
+      "Ability to propose next steps and roadblock solutions and anticipate questions and challenges early, manage time, and follow work plans."
+    ],
+    "certifications": [],
+    "languages": [],
+    "domainKnowledge": [],
+    "minimumEducation": "Bachelor's degree in Finance or Accounting or equivalent practical experience.",
+    "minimumExperienceYears": 4
+  },
+  "skills": {
+    "languages": [],
+    "frontend": [],
+    "backend": [],
+    "database": [],
+    "cloud": [],
+    "devops": [],
+    "testing": [],
+    "ai": [],
+    "operatingSystems": [],
+    "mobile": [],
+    "tools": [],
+    "softSkills": [],
+    "miscellaneous": []
+  },
+  "responsibilities": {
+    "primary": [
+      "Be accountable for the accuracy, timeliness, effectiveness, and efficiency of all accounting and finance control related processes in Korea.",
+      "Manage annual statutory financial statements, audits, tax compliance, and regular in-depth analysis to ensure the integrity and accuracy of books.",
+      "Build relationships and communicate effectively with regional partners, in-country business managers, Technical Accounting, Tax, Treasury, Legal, Compliance, and Audit.",
+      "Recognize potential areas of risk and develop robust, scalable risk management solutions.",
+      "Possess knowledge of accounting tools and drive automation by adopting ERP systems, SQL, data analytics, and AI to eliminate manual work."
+    ],
+    "secondary": [],
+    "leadership": [],
+    "communication": [],
+    "other": []
+  },
+  "compensation": {
+    "bonus": false,
+    "equity": false
+  },
+  "benefits": {
+    "benefits": []
+  },
+  "metadata": {
+    "providerId": "Google Careers",
+    "parserVersion": "2.0.0",
+    "processedAt": "2026-01-01T00:00:00.000Z",
+    "warnings": []
+  }
+}

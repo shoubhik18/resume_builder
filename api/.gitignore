@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+build/
+
+# Sensitive environment variables
+.env
+.env.*
+!.env.example
+
+# Resume line model: exported lines contain resume text
+ml/resume-lines/.venv/
+ml/resume-lines/data/
+__pycache__/
+
+# Logs and debug files
+*.log
+npm-debug.log*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

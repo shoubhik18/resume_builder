@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700&family=DM+Sans:wght@400;500;700&family=Fira+Code:wght@400;500;600&family=Fira+Sans:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Lato:wght@300;400;700&family=Libre+Baskerville:wght@400;700&family=Lora:ital,wght@0,400;0,600;0,700&family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=PT+Serif:wght@400;700&family=Raleway:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&family=Source+Code+Pro:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&family=Work+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-indigo-50: #f0f9ff;
+  --color-indigo-100: #e0f2fe;
+  --color-indigo-200: #bae6fd;
+  --color-indigo-300: #7dd3fc;
+  --color-indigo-400: #38bdf8;
+  --color-indigo-500: #0ea5e9;
+  --color-indigo-600: #0284c7;
+  --color-indigo-700: #0284c7;
+  --color-indigo-800: #0369a1;
+  --color-indigo-900: #075985;
+  --color-indigo-950: #0c4a6e;
+}
+
+@layer base {
+  :root {
+    --primary: #0284c7;
+    --primary-container: #0369a1;
+    --primary-fixed: #bae6fd;
+    --tertiary: #6d28d9;
+    --error: #dc2626;
+    --background: #f8fafc;
+    --surface: #ffffff;
+    --surface-secondary: #f1f5f9;
+    --border: #e2e8f0;
+    --text-main: #0f172a;
+    --text-secondary: #475569;
+    --outline: #94a3b8;
+    --accent-blue: #0284c7;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Laser Scan Beam Animation */
+@keyframes scan {
+
+  0%,
+  100% {
+    transform: translateY(-225px);
+    opacity: 0;
+  }
+
+  15%,
+  80% {
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateY(225px);
+  }
+}
+
+.laser-scan-line {
+  animation: scan 3.6s ease-in-out infinite;
+  box-shadow: 0 0 14px 3px rgba(2, 132, 199, 0.55);
+}
+
+/* Live preview: let template roots grow so we can measure multi-page height */
+.resume-paginated-content > * {
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+.resume-paginated-content .overflow-hidden {
+  overflow: visible !important;
+}
+
+/* Print styling for clean multi-page A4 export */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  html,
+  body {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Remove all non-printable builder studio UI (toasts never belong in PDF/print) */
+  .no-print,
+  aside,
+  header,
+  nav,
+  button,
+  input,
+  textarea,
+  [data-rht-toaster],
+  div[class*="go"][style*="z-index"],
+  [role="dialog"]:not(:has(#resume-printable-area)),
+  [aria-modal="true"]:not(:has(#resume-printable-area)) {
+    display: none !important;
+  }
+
+  /* Transparently collapse all studio wrapper ancestors */
+  main,
+  #__next,
+  .print\:block {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Resume Printable Canvas (stacked A4 pages) */
+  #resume-printable-area {
+    display: block !important;
+    position: static !important;
+    width: 210mm !important;
+    max-width: 210mm !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+
+  /* Docs-style page shells — one printed page each */
+  .resume-preview-page {
+    display: block !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    max-width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: hidden !important;
+    background: #ffffff !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .resume-preview-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* Non-page children inside canvas (legacy single-canvas fallback) */
+  #resume-printable-area > div:not(.resume-preview-page):not(.no-print) {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  /* Convert vertical flex containers into blocks so Chromium paginates smoothly across pages */
+  #resume-printable-area .flex-col,
+  #resume-printable-area div[style*="flex-direction: column"],
+  #resume-printable-area div[style*="flex-direction:column"] {
+    display: block !important;
+  }
+
+  /* Section Spacing in print */
+  #resume-printable-area div[style*="flex-direction: column"] > div,
+  #resume-printable-area div[style*="flex-direction:column"] > div,
+  #resume-printable-area .flex-col > div {
+    margin-bottom: 8px !important;
+  }
+
+  #resume-printable-area div[style*="flex-direction: column"] > div:last-child,
+  #resume-printable-area div[style*="flex-direction:column"] > div:last-child,
+  #resume-printable-area .flex-col > div:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* Keep headings attached to the content directly following them */
+  #resume-printable-area h1,
+  #resume-printable-area h2,
+  #resume-printable-area h3,
+  #resume-printable-area h4 {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  /* Individual list items avoid splitting mid-line */
+  #resume-printable-area li {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Clean paragraph pagination */
+  #resume-printable-area p {
+    orphans: 2 !important;
+    widows: 2 !important;
+  }
+}

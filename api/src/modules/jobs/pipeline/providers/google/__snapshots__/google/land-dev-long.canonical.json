@@ -1,0 +1,117 @@
+{
+  "job": {
+    "title": "Land Development Manager, Data Centers",
+    "summary": "Google's infrastructure needs go far beyond server computers. As Google's products and services scale the globe, the Strategic Negotiation team works behind the scenes to secure infrastructure for Google's future -- everything from underwater cables to physical data center space. As a Strategic Negotiator, you combine your deep market knowledge of a given sector with tech industry savvy to negotiate cost-effective solutions to support Google's infrastructure growth. You'll work with specific...",
+    "description": "Google's infrastructure needs go far beyond server computers. As Google's products and services scale the globe, the Strategic Negotiation team works behind the scenes to secure infrastructure for Google's future -- everything from underwater cables to physical data center space. As a Strategic Negotiator, you combine your deep market knowledge of a given sector with tech industry savvy to negotiate cost-effective solutions to support Google's infrastructure growth. You'll work with specific project teams on negotiating deals, managing vendor and partner relationships and presenting deal recommendations to our Tech leadership. Your successful negotiations have the potential to save Google millions of dollars in operating costs and impact every part of the business.\n\nWithin Infrastructure Construction & Asset Management (ICAM), the Data Center Land Development team stewards Google’s owned data centers and supporting infrastructure post-acquisition. We bridge the gap between raw land and construction, ensuring on-time capacity delivery by mitigating risk, securing complex land entitlements, and negotiating utility agreements to build a scalable real estate foundation.\n\nAs a Land Development and Portfolio Manager, you will partner with cross-functional teams to lead pre-construction development on owned sites. You will take ownership of land-use entitlements, finalize provider agreements, and coordinate off-site infrastructure to ensure sites operate on schedule, within budget, and at full capacity. Serving as the primary site lead from post-acquisition through asset end-of-life, you will cultivate vital relationships with local jurisdictions, utility partners, and engineering teams to drive long-term operational success.\n\nThe AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide.\n\nWe're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.\n\nIndividual pay is determined by factors including job-related skills, experience, and relevant education or training.\n\nUS: $176000 - $256000 (USD) + 20% bonus target + equity + benefits\n\nLearn more about benefits at Google.",
+    "employmentType": "Other",
+    "workMode": "Unknown",
+    "jobLevel": "Senior"
+  },
+  "company": {
+    "name": "Google",
+    "description": "",
+    "website": "https://about.google"
+  },
+  "location": {
+    "relocation": false,
+    "visaSponsorship": false,
+    "additional": [
+      {
+        "city": "Addison",
+        "state": "TX",
+        "country": "USA"
+      },
+      {
+        "city": "New York",
+        "state": "NY",
+        "country": "USA"
+      },
+      {
+        "city": "Reston",
+        "state": "VA",
+        "country": "USA"
+      },
+      {
+        "city": "San Francisco",
+        "state": "CA",
+        "country": "USA"
+      },
+      {
+        "city": "Sunnyvale",
+        "state": "CA",
+        "country": "USA"
+      },
+      {
+        "city": "Thornton",
+        "state": "CO",
+        "country": "USA"
+      }
+    ],
+    "city": "Kirkland",
+    "state": "WA",
+    "country": "USA"
+  },
+  "requirements": {
+    "requiredExperience": [
+      "Bachelor's degree or equivalent practical experience.",
+      "10 years of experience leading negotiations or business development."
+    ],
+    "preferredExperience": [
+      "Master's degree in Urban Planning, Architecture, Civil Engineering, Real Estate, or a related field.",
+      "Experience managing greenfield land development, site selection, and real estate transactions for large-scale data centers or mission-critical facilities.",
+      "Experience in agreement drafting, redlining, and delivering presentations.",
+      "Experience successfully leading negotiations on land entitlements and infrastructure agreements on large complex projects using internal and external resources.",
+      "Track record of collaborating with utility providers and local governments to secure power allocations, with an understanding of power transmission and data center technology.",
+      "Expertise in project economics, risk management, financial modeling, budgeting, indirect taxes, and economic development policy."
+    ],
+    "certifications": [],
+    "languages": [],
+    "domainKnowledge": [],
+    "minimumEducation": "Bachelor's degree or equivalent practical experience.",
+    "preferredEducation": "Master's degree in Urban Planning, Architecture, Civil Engineering, Real Estate, or a related field.",
+    "minimumExperienceYears": 10
+  },
+  "skills": {
+    "languages": [],
+    "frontend": [],
+    "backend": [],
+    "database": [],
+    "cloud": [],
+    "devops": [],
+    "testing": [],
+    "ai": [],
+    "operatingSystems": [],
+    "mobile": [],
+    "tools": [],
+    "softSkills": [],
+    "miscellaneous": []
+  },
+  "responsibilities": {
+    "primary": [
+      "Negotiate utility infrastructure and extension agreements (water, wastewater, gas, power, roads) with providers and AHJs. Ensure third-party and company-delivered extensions are timely, cost-effective, and secured with firm capacity and protective terms.",
+      "Support civil, utility, and building construction programs by ensuring campuses are development ready and aligned with schedules. Coordinate zoning, entitlements, easement actions, environmental mitigations, permitting (air, discharge), and grid or traffic impact studies.",
+      "Serve as the lead liaison with local and national utility providers for supply strategy. Facilitate critical negotiations between internal technical teams and external partners to secure the utility capacity needed for planned data center developments.",
+      "Manage all development activities to consistently meet or exceed required infrastructure delivery schedules as determined and communicated by internal capacity planning teams."
+    ],
+    "secondary": [],
+    "leadership": [],
+    "communication": [],
+    "other": []
+  },
+  "compensation": {
+    "bonus": true,
+    "equity": true,
+    "currency": "USD",
+    "minimumSalary": 176000,
+    "maximumSalary": 256000
+  },
+  "benefits": {
+    "benefits": []
+  },
+  "metadata": {
+    "providerId": "Google Careers",
+    "parserVersion": "2.0.0",
+    "processedAt": "2026-01-01T00:00:00.000Z",
+    "warnings": []
+  }
+}

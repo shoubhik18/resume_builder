@@ -1,0 +1,16 @@
+{
+  "experience": [
+    {
+      "title": "Software Intern",
+      "company": "Example Labs",
+      "bullets": ["Wrote unit tests for the billing service"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Campus Portal",
+      "bullets": ["Built the login page with React"]
+    }
+  ],
+  "education": [{ "institution": "Example College" }]
+}

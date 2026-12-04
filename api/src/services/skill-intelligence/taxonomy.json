@@ -1,0 +1,731 @@
+{
+  "categories": [
+    "Programming Languages",
+    "Frontend / Web Development",
+    "Backend Development",
+    "Frameworks & Libraries",
+    "Databases",
+    "Cloud & Cloud Platforms",
+    "DevOps & CI/CD",
+    "AI / Machine Learning",
+    "Data Science / Analytics",
+    "Data Structures & Algorithms",
+    "Computer Science Fundamentals",
+    "Operating Systems",
+    "Networking",
+    "Testing / QA",
+    "Version Control",
+    "Development Tools / IDEs",
+    "Build Tools",
+    "Containers & Orchestration",
+    "APIs / Web Services",
+    "Security",
+    "Big Data",
+    "Mobile Development",
+    "Design / UI/UX",
+    "Project Management / Methodologies",
+    "Other Technical Skills"
+  ],
+  "skills": [
+    {
+      "canonical": "Python",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Data Science / Analytics"],
+      "aliases": ["python", "python3", "python 3", "py"]
+    },
+    {
+      "canonical": "Java",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["java", "core java", "java 8", "java 11", "java 17", "java 21"]
+    },
+    {
+      "canonical": "JavaScript",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Frontend / Web Development"],
+      "aliases": ["javascript", "js", "ecmascript", "es6", "es6+"]
+    },
+    {
+      "canonical": "TypeScript",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Frontend / Web Development"],
+      "aliases": ["typescript", "ts"]
+    },
+    {
+      "canonical": "C++",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Computer Science Fundamentals"],
+      "aliases": ["c++", "cpp"]
+    },
+    {
+      "canonical": "C",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Computer Science Fundamentals"],
+      "aliases": ["c language"]
+    },
+    {
+      "canonical": "C#",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["c#", "csharp", "c sharp"]
+    },
+    {
+      "canonical": "Go",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Backend Development", "Cloud & Cloud Platforms"],
+      "aliases": ["go", "golang"]
+    },
+    {
+      "canonical": "Rust",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Backend Development", "Security"],
+      "aliases": ["rust", "rustlang"]
+    },
+    {
+      "canonical": "PHP",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["php", "php7", "php8"]
+    },
+    {
+      "canonical": "Ruby",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["ruby"]
+    },
+    {
+      "canonical": "Kotlin",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Mobile Development", "Backend Development"],
+      "aliases": ["kotlin"]
+    },
+    {
+      "canonical": "Swift",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Mobile Development"],
+      "aliases": ["swift"]
+    },
+    {
+      "canonical": "Dart",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Mobile Development"],
+      "aliases": ["dart"]
+    },
+    {
+      "canonical": "HTML",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": [],
+      "aliases": ["html", "html5"]
+    },
+    {
+      "canonical": "CSS",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": [],
+      "aliases": ["css", "css3"]
+    },
+    {
+      "canonical": "React",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["react", "react.js", "reactjs"],
+      "parent": "JavaScript"
+    },
+    {
+      "canonical": "Angular",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["angular", "angular.js", "angularjs", "angular 2+"],
+      "parent": "TypeScript"
+    },
+    {
+      "canonical": "Vue",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["vue", "vue.js", "vuejs", "vue 3"],
+      "parent": "JavaScript"
+    },
+    {
+      "canonical": "Next.js",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries", "Backend Development"],
+      "aliases": ["next.js", "nextjs", "next js"],
+      "parent": "React"
+    },
+    {
+      "canonical": "Svelte",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["svelte", "sveltekit"]
+    },
+    {
+      "canonical": "Tailwind CSS",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries", "Design / UI/UX"],
+      "aliases": ["tailwind", "tailwind css", "tailwindcss"]
+    },
+    {
+      "canonical": "Bootstrap",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["bootstrap", "bootstrap 5"]
+    },
+    {
+      "canonical": "Redux",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["redux", "redux toolkit", "rtk"]
+    },
+    {
+      "canonical": "jQuery",
+      "primaryCategory": "Frontend / Web Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["jquery"]
+    },
+    {
+      "canonical": "Node.js",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["APIs / Web Services"],
+      "aliases": ["node.js", "nodejs", "node js", "node"],
+      "parent": "JavaScript"
+    },
+    {
+      "canonical": "Express.js",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["express", "express.js", "expressjs"],
+      "parent": "Node.js"
+    },
+    {
+      "canonical": "NestJS",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["nestjs", "nest.js"],
+      "parent": "TypeScript"
+    },
+    {
+      "canonical": "Django",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["django"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "Flask",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["flask"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "FastAPI",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["APIs / Web Services", "Frameworks & Libraries"],
+      "aliases": ["fastapi", "fast api"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "Spring Boot",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["spring boot", "springboot", "spring-boot", "spring framework", "spring"],
+      "parent": "Java"
+    },
+    {
+      "canonical": "ASP.NET Core",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["asp.net", "asp.net core", ".net core", "dotnet core", ".net"],
+      "parent": "C#"
+    },
+    {
+      "canonical": "Ruby on Rails",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["rails", "ruby on rails"],
+      "parent": "Ruby"
+    },
+    {
+      "canonical": "Laravel",
+      "primaryCategory": "Backend Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["laravel"],
+      "parent": "PHP"
+    },
+    {
+      "canonical": "SQL",
+      "primaryCategory": "Programming Languages",
+      "secondaryCategories": ["Databases"],
+      "aliases": ["sql", "structured query language", "rdbms"]
+    },
+    {
+      "canonical": "MySQL",
+      "primaryCategory": "Databases",
+      "secondaryCategories": [],
+      "aliases": ["mysql", "my sql"],
+      "parent": "SQL"
+    },
+    {
+      "canonical": "PostgreSQL",
+      "primaryCategory": "Databases",
+      "secondaryCategories": [],
+      "aliases": ["postgresql", "postgres", "psql", "postgre sql"],
+      "parent": "SQL"
+    },
+    {
+      "canonical": "MongoDB",
+      "primaryCategory": "Databases",
+      "secondaryCategories": [],
+      "aliases": ["mongodb", "mongo", "mongo db"]
+    },
+    {
+      "canonical": "Redis",
+      "primaryCategory": "Databases",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["redis"]
+    },
+    {
+      "canonical": "SQLite",
+      "primaryCategory": "Databases",
+      "secondaryCategories": [],
+      "aliases": ["sqlite", "sqlite3"],
+      "parent": "SQL"
+    },
+    {
+      "canonical": "Oracle Database",
+      "primaryCategory": "Databases",
+      "secondaryCategories": [],
+      "aliases": ["oracle", "oracle database", "oracle db", "pl/sql", "plsql"],
+      "parent": "SQL"
+    },
+    {
+      "canonical": "Microsoft SQL Server",
+      "primaryCategory": "Databases",
+      "secondaryCategories": [],
+      "aliases": ["mssql", "sql server", "microsoft sql server", "t-sql", "tsql"],
+      "parent": "SQL"
+    },
+    {
+      "canonical": "Cassandra",
+      "primaryCategory": "Databases",
+      "secondaryCategories": ["Big Data"],
+      "aliases": ["cassandra", "apache cassandra"]
+    },
+    {
+      "canonical": "DynamoDB",
+      "primaryCategory": "Databases",
+      "secondaryCategories": ["Cloud & Cloud Platforms"],
+      "aliases": ["dynamodb", "dynamo db", "aws dynamodb"]
+    },
+    {
+      "canonical": "Elasticsearch",
+      "primaryCategory": "Databases",
+      "secondaryCategories": ["Big Data"],
+      "aliases": ["elasticsearch", "elastic search", "elastic stack"]
+    },
+    {
+      "canonical": "Firebase",
+      "primaryCategory": "Cloud & Cloud Platforms",
+      "secondaryCategories": ["Databases", "Mobile Development"],
+      "aliases": ["firebase", "firestore", "firebase firestore"]
+    },
+    {
+      "canonical": "Supabase",
+      "primaryCategory": "Databases",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["supabase"]
+    },
+    {
+      "canonical": "Amazon Web Services",
+      "primaryCategory": "Cloud & Cloud Platforms",
+      "secondaryCategories": ["DevOps & CI/CD"],
+      "aliases": ["aws", "amazon web services", "amazon aws"]
+    },
+    {
+      "canonical": "Google Cloud Platform",
+      "primaryCategory": "Cloud & Cloud Platforms",
+      "secondaryCategories": ["DevOps & CI/CD"],
+      "aliases": ["gcp", "google cloud platform", "google cloud"]
+    },
+    {
+      "canonical": "Microsoft Azure",
+      "primaryCategory": "Cloud & Cloud Platforms",
+      "secondaryCategories": ["DevOps & CI/CD"],
+      "aliases": ["azure", "microsoft azure", "ms azure"]
+    },
+    {
+      "canonical": "Docker",
+      "primaryCategory": "Containers & Orchestration",
+      "secondaryCategories": ["DevOps & CI/CD"],
+      "aliases": ["docker", "docker compose", "containerization"]
+    },
+    {
+      "canonical": "Kubernetes",
+      "primaryCategory": "Containers & Orchestration",
+      "secondaryCategories": ["DevOps & CI/CD", "Cloud & Cloud Platforms"],
+      "aliases": ["kubernetes", "k8s"]
+    },
+    {
+      "canonical": "Terraform",
+      "primaryCategory": "DevOps & CI/CD",
+      "secondaryCategories": ["Cloud & Cloud Platforms"],
+      "aliases": ["terraform", "iac", "infrastructure as code"]
+    },
+    {
+      "canonical": "Ansible",
+      "primaryCategory": "DevOps & CI/CD",
+      "secondaryCategories": [],
+      "aliases": ["ansible"]
+    },
+    {
+      "canonical": "Jenkins",
+      "primaryCategory": "DevOps & CI/CD",
+      "secondaryCategories": ["Build Tools"],
+      "aliases": ["jenkins", "jenkins ci"]
+    },
+    {
+      "canonical": "CI/CD",
+      "primaryCategory": "DevOps & CI/CD",
+      "secondaryCategories": [],
+      "aliases": ["ci/cd", "ci cd", "continuous integration", "continuous deployment", "continuous delivery"]
+    },
+    {
+      "canonical": "GitHub Actions",
+      "primaryCategory": "DevOps & CI/CD",
+      "secondaryCategories": ["Build Tools"],
+      "aliases": ["github actions", "gh actions"]
+    },
+    {
+      "canonical": "GitLab CI",
+      "primaryCategory": "DevOps & CI/CD",
+      "secondaryCategories": [],
+      "aliases": ["gitlab ci", "gitlab ci/cd"]
+    },
+    {
+      "canonical": "TensorFlow",
+      "primaryCategory": "AI / Machine Learning",
+      "secondaryCategories": ["Frameworks & Libraries", "Data Science / Analytics"],
+      "aliases": ["tensorflow", "tf"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "PyTorch",
+      "primaryCategory": "AI / Machine Learning",
+      "secondaryCategories": ["Frameworks & Libraries", "Data Science / Analytics"],
+      "aliases": ["pytorch", "torch"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "Keras",
+      "primaryCategory": "AI / Machine Learning",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["keras"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "Scikit-Learn",
+      "primaryCategory": "AI / Machine Learning",
+      "secondaryCategories": ["Data Science / Analytics", "Frameworks & Libraries"],
+      "aliases": ["scikit-learn", "scikit learn", "sklearn"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "Natural Language Processing",
+      "primaryCategory": "AI / Machine Learning",
+      "secondaryCategories": ["Data Science / Analytics"],
+      "aliases": ["nlp", "natural language processing"]
+    },
+    {
+      "canonical": "Computer Vision",
+      "primaryCategory": "AI / Machine Learning",
+      "secondaryCategories": [],
+      "aliases": ["computer vision", "cv", "opencv"]
+    },
+    {
+      "canonical": "Large Language Models",
+      "primaryCategory": "AI / Machine Learning",
+      "secondaryCategories": [],
+      "aliases": ["llm", "llms", "large language models", "generative ai", "genai", "rag", "langchain"]
+    },
+    {
+      "canonical": "Pandas",
+      "primaryCategory": "Data Science / Analytics",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["pandas"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "NumPy",
+      "primaryCategory": "Data Science / Analytics",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["numpy"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "Matplotlib",
+      "primaryCategory": "Data Science / Analytics",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["matplotlib", "seaborn"],
+      "parent": "Python"
+    },
+    {
+      "canonical": "Tableau",
+      "primaryCategory": "Data Science / Analytics",
+      "secondaryCategories": [],
+      "aliases": ["tableau"]
+    },
+    {
+      "canonical": "Power BI",
+      "primaryCategory": "Data Science / Analytics",
+      "secondaryCategories": [],
+      "aliases": ["power bi", "powerbi"]
+    },
+    {
+      "canonical": "Data Structures and Algorithms",
+      "primaryCategory": "Computer Science Fundamentals",
+      "secondaryCategories": ["Data Structures & Algorithms"],
+      "aliases": ["data structures and algorithms", "data structures & algorithms", "data structures", "algorithms", "dsa"]
+    },
+    {
+      "canonical": "Database Management Systems",
+      "primaryCategory": "Computer Science Fundamentals",
+      "secondaryCategories": ["Databases"],
+      "aliases": ["dbms", "rdbms", "database management systems", "database management system"]
+    },
+    {
+      "canonical": "Object-Oriented Programming",
+      "primaryCategory": "Computer Science Fundamentals",
+      "secondaryCategories": [],
+      "aliases": ["oop", "oops", "object-oriented programming", "object oriented programming"]
+    },
+    {
+      "canonical": "Computer Networks",
+      "primaryCategory": "Computer Science Fundamentals",
+      "secondaryCategories": ["Networking"],
+      "aliases": ["computer networks", "networking", "computer networking", "cn"]
+    },
+    {
+      "canonical": "Operating Systems",
+      "primaryCategory": "Computer Science Fundamentals",
+      "secondaryCategories": ["Operating Systems"],
+      "aliases": ["operating systems", "operating system", "os concepts"]
+    },
+    {
+      "canonical": "System Design",
+      "primaryCategory": "Computer Science Fundamentals",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["system design", "distributed systems", "high availability"]
+    },
+    {
+      "canonical": "Design Patterns",
+      "primaryCategory": "Computer Science Fundamentals",
+      "secondaryCategories": [],
+      "aliases": ["design patterns", "solid principles", "solid"]
+    },
+    {
+      "canonical": "Linux",
+      "primaryCategory": "Operating Systems",
+      "secondaryCategories": ["DevOps & CI/CD"],
+      "aliases": ["linux", "ubuntu", "debian", "centos", "redhat", "unix", "bash", "shell scripting"]
+    },
+    {
+      "canonical": "Windows Server",
+      "primaryCategory": "Operating Systems",
+      "secondaryCategories": [],
+      "aliases": ["windows server", "powershell"]
+    },
+    {
+      "canonical": "Git",
+      "primaryCategory": "Version Control",
+      "secondaryCategories": ["DevOps & CI/CD"],
+      "aliases": ["git"]
+    },
+    {
+      "canonical": "GitHub",
+      "primaryCategory": "Version Control",
+      "secondaryCategories": ["Development Tools / IDEs"],
+      "aliases": ["github", "git hub"]
+    },
+    {
+      "canonical": "GitLab",
+      "primaryCategory": "Version Control",
+      "secondaryCategories": ["DevOps & CI/CD"],
+      "aliases": ["gitlab", "git lab"]
+    },
+    {
+      "canonical": "Bitbucket",
+      "primaryCategory": "Version Control",
+      "secondaryCategories": [],
+      "aliases": ["bitbucket"]
+    },
+    {
+      "canonical": "Visual Studio Code",
+      "primaryCategory": "Development Tools / IDEs",
+      "secondaryCategories": [],
+      "aliases": ["vs code", "vscode", "visual studio code"]
+    },
+    {
+      "canonical": "IntelliJ IDEA",
+      "primaryCategory": "Development Tools / IDEs",
+      "secondaryCategories": [],
+      "aliases": ["intellij", "intellij idea"]
+    },
+    {
+      "canonical": "Eclipse",
+      "primaryCategory": "Development Tools / IDEs",
+      "secondaryCategories": [],
+      "aliases": ["eclipse", "eclipse ide"]
+    },
+    {
+      "canonical": "Postman",
+      "primaryCategory": "Development Tools / IDEs",
+      "secondaryCategories": ["APIs / Web Services", "Testing / QA"],
+      "aliases": ["postman", "insomnia"]
+    },
+    {
+      "canonical": "Jira",
+      "primaryCategory": "Project Management / Methodologies",
+      "secondaryCategories": ["Development Tools / IDEs"],
+      "aliases": ["jira", "atlassian jira"]
+    },
+    {
+      "canonical": "Webpack",
+      "primaryCategory": "Build Tools",
+      "secondaryCategories": ["Frontend / Web Development"],
+      "aliases": ["webpack"]
+    },
+    {
+      "canonical": "Vite",
+      "primaryCategory": "Build Tools",
+      "secondaryCategories": ["Frontend / Web Development"],
+      "aliases": ["vite", "vitejs"]
+    },
+    {
+      "canonical": "REST APIs",
+      "primaryCategory": "APIs / Web Services",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["rest", "restful", "rest api", "rest apis", "restful api", "restful apis"]
+    },
+    {
+      "canonical": "GraphQL",
+      "primaryCategory": "APIs / Web Services",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["graphql", "graph ql", "apollo graphql"]
+    },
+    {
+      "canonical": "gRPC",
+      "primaryCategory": "APIs / Web Services",
+      "secondaryCategories": ["Backend Development", "Networking"],
+      "aliases": ["grpc", "protobuf", "protocol buffers"]
+    },
+    {
+      "canonical": "WebSockets",
+      "primaryCategory": "APIs / Web Services",
+      "secondaryCategories": ["Networking"],
+      "aliases": ["websockets", "websocket", "socket.io"]
+    },
+    {
+      "canonical": "Selenium",
+      "primaryCategory": "Testing / QA",
+      "secondaryCategories": [],
+      "aliases": ["selenium", "selenium webdriver"]
+    },
+    {
+      "canonical": "Jest",
+      "primaryCategory": "Testing / QA",
+      "secondaryCategories": ["Frontend / Web Development", "Frameworks & Libraries"],
+      "aliases": ["jest"]
+    },
+    {
+      "canonical": "Cypress",
+      "primaryCategory": "Testing / QA",
+      "secondaryCategories": ["Frontend / Web Development"],
+      "aliases": ["cypress", "cypress.io"]
+    },
+    {
+      "canonical": "JUnit",
+      "primaryCategory": "Testing / QA",
+      "secondaryCategories": ["Backend Development"],
+      "aliases": ["junit", "junit 5"]
+    },
+    {
+      "canonical": "PyTest",
+      "primaryCategory": "Testing / QA",
+      "secondaryCategories": [],
+      "aliases": ["pytest"]
+    },
+    {
+      "canonical": "OAuth",
+      "primaryCategory": "Security",
+      "secondaryCategories": ["APIs / Web Services"],
+      "aliases": ["oauth", "oauth2", "oauth 2.0", "jwt", "json web tokens"]
+    },
+    {
+      "canonical": "Cybersecurity",
+      "primaryCategory": "Security",
+      "secondaryCategories": [],
+      "aliases": ["cybersecurity", "information security", "infosec", "penetration testing", "vulnerability assessment"]
+    },
+    {
+      "canonical": "Apache Spark",
+      "primaryCategory": "Big Data",
+      "secondaryCategories": ["Data Science / Analytics"],
+      "aliases": ["spark", "apache spark", "pyspark"]
+    },
+    {
+      "canonical": "Apache Kafka",
+      "primaryCategory": "Big Data",
+      "secondaryCategories": ["Backend Development", "DevOps & CI/CD"],
+      "aliases": ["kafka", "apache kafka"]
+    },
+    {
+      "canonical": "Hadoop",
+      "primaryCategory": "Big Data",
+      "secondaryCategories": [],
+      "aliases": ["hadoop", "apache hadoop", "mapreduce"]
+    },
+    {
+      "canonical": "React Native",
+      "primaryCategory": "Mobile Development",
+      "secondaryCategories": ["Frontend / Web Development", "Frameworks & Libraries"],
+      "aliases": ["react native", "react-native"],
+      "parent": "React"
+    },
+    {
+      "canonical": "Flutter",
+      "primaryCategory": "Mobile Development",
+      "secondaryCategories": ["Frameworks & Libraries"],
+      "aliases": ["flutter"],
+      "parent": "Dart"
+    },
+    {
+      "canonical": "Android Development",
+      "primaryCategory": "Mobile Development",
+      "secondaryCategories": [],
+      "aliases": ["android", "android sdk", "android studio"]
+    },
+    {
+      "canonical": "iOS Development",
+      "primaryCategory": "Mobile Development",
+      "secondaryCategories": [],
+      "aliases": ["ios", "ios development", "xcode"]
+    },
+    {
+      "canonical": "Figma",
+      "primaryCategory": "Design / UI/UX",
+      "secondaryCategories": ["Development Tools / IDEs"],
+      "aliases": ["figma"]
+    },
+    {
+      "canonical": "Adobe XD",
+      "primaryCategory": "Design / UI/UX",
+      "secondaryCategories": [],
+      "aliases": ["adobe xd", "sketch"]
+    },
+    {
+      "canonical": "Agile Methodologies",
+      "primaryCategory": "Project Management / Methodologies",
+      "secondaryCategories": [],
+      "aliases": ["agile", "scrum", "kanban", "sprint planning", "agile methodology", "agile methodologies"]
+    }
+  ]
+}

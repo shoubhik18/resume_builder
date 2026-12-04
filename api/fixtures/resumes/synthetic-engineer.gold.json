@@ -1,0 +1,19 @@
+{
+  "experience": [
+    {
+      "title": "Engineer",
+      "company": "Northwind",
+      "bullets": [
+        "Built a dashboard that reduced page load time by 40%",
+        "Led a team of four engineers"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "HRMS",
+      "bullets": ["Shipped the attendance module for the client portal"]
+    }
+  ],
+  "education": [{ "institution": "Example University" }]
+}
